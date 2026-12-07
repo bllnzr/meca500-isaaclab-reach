@@ -1,0 +1,36 @@
+# Robot asset and checkpoints: not published until licences are reviewed
+/assets/*
+!/assets/README.md
+/checkpoints/*
+!/checkpoints/README.md
+/local_review/
+
+# Isaac Lab / RL outputs
+logs/
+outputs/
+runs/
+wandb/
+videos/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
