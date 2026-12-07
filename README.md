@@ -21,7 +21,7 @@ robot shares one policy and has its own target, so a single GPU collects experie
 from hundreds of arms in parallel.
 
 This project is the simulation counterpart to the
-[**meca500-ik-clone**](https://github.com/<OWNER>/meca500-ik-clone) project, which
+[**meca500-ik-clone**](https://github.com/bllnzr/meca500-ik-clone) project, which
 learns the real Meca500's closed-source IK for a Unity digital twin.
 
 ## The task

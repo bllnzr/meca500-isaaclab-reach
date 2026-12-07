@@ -11,7 +11,7 @@ title = "Meca500 Reach"
 author = "Bilal Nazeer"
 maintainer = "Bilal Nazeer"
 description="GPU-parallel reinforcement-learning reaching task for the Mecademic Meca500 in Isaac Lab"
-repository = "https://github.com/<OWNER>/meca500-isaaclab-reach"
+repository = "https://github.com/bllnzr/meca500-isaaclab-reach"
 keywords = ["isaaclab", "reinforcement-learning", "meca500", "robot-arm", "reaching", "skrl"]
 
 [dependencies]
